@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>8岁男童意外失踪7日，城外发现尸体，万人落泪！- 西安新闻</title>
+    <!-- 引入Tailwind CSS优化样式 -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- 配置庄重简洁的色调（适配悲剧新闻氛围） -->
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        news: {
+                            title: '#1A202C', // 标题深灰色，庄重不刺眼
+                            text: '#2D3748',  // 正文深灰色，易读
+                            accent: '#2B6CB0',// 强调色（如来源、时间），温和蓝色
+                            light: '#EDF2F7'  // 背景浅灰色，提升阅读舒适度
+                        }
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'system-ui', 'sans-serif'], // 无衬线字体，适合新闻阅读
+                    },
+                }
+            }
+        }
+    </script>
+    <style type="text/tailwindcss">
+        @layer utilities {
+            .news-container {
+                max-width: 800px; /* 新闻正文宽度适配，避免过宽影响阅读 */
+            }
+            .section-divider {
+                height: 1px;
+                background-color: #E2E8F0;
+                margin: 2rem 0;
+            }
+        }
+    </style>
+</head>
+<body class="bg-news-light font-sans">
+    <!-- 页面头部：导航与新闻来源 -->
+    <header class="bg-white shadow-sm sticky top-0 z-10">
+        <div class="container mx-auto px-4 py-4 flex flex-col md:flex-row justify-between items-center">
+            <!-- 新闻机构标识 -->
+            <div class="flex items-center mb-4 md:mb-0">
+                <span class="text-news-accent font-bold text-xl">西安晚报</span>
+                <span class="text-gray-400 ml-2 text-sm">本地权威新闻平台</span>
+            </div>
+            <!-- 简单导航 -->
+            <nav class="flex space-x-6">
+                <a href="#" class="text-news-text hover:text-news-accent text-sm transition-colors">首页</a>
+                <a href="#" class="text-news-text hover:text-news-accent text-sm transition-colors">本地</a>
+                <a href="#" class="text-news-text hover:text-news-accent text-sm transition-colors">社会</a>
+                <a href="#" class="text-news-text hover:text-news-accent text-sm transition-colors">热线</a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- 新闻主体内容 -->
+    <main class="container mx-auto px-4 py-8">
+        <!-- 新闻标题区 -->
+        <div class="news-container mx-auto mb-8">
+            <h1 class="text-[clamp(1.5rem,3vw,2.25rem)] font-bold text-news-title leading-tight mb-4">
+                8 岁男童意外失踪 7 日，城外发现尸体，万人落泪！
+            </h1>
+            <!-- 新闻元信息：时间、来源（已移除记者名字） -->
+            <div class="flex flex-wrap items-center text-gray-500 text-sm mb-6">
+                <span class="mr-4"><i class="fa fa-calendar-o mr-1"></i> 2010年02月28日</span>
+                <span><i class="fa fa-map-marker mr-1"></i> 来源：西安</span>
+            </div>
+            <!-- 新闻导读（概括核心内容） -->
+            <div class="bg-white p-4 rounded-lg shadow-sm mb-8 border-l-4 border-news-accent">
+                <p class="text-news-text italic">
+                    2010年2月20日，西安8岁男童蒋光在菜市场随父购物时被黑衣人掳走。7天里，警方全力追查、市民自发搜救、全网祈福，却最终在2月27日于长安区荒沟发现孩子遗体。悲剧结果令全城心碎，也引发公众对儿童安全的强烈关注。
+                </p>
+            </div>
+        </div>
+
+        <!-- 新闻正文区 -->
+        <div class="news-container mx-auto bg-white p-6 md:p-10 rounded-lg shadow-sm">
+            <!-- 导语：新闻核心概括 -->
+            <p class="text-news-text text-lg leading-relaxed mb-6">
+                本报西安讯 2010 年 2 月 27 日，一则令人心碎的消息在西安城内传开 —— 此前于 2 月 20 日失踪的 8 岁男童蒋光，其遗体在西安城外长安区一处荒沟内被发现。从男童被黑衣人掳走到遗体找到，整整 7 天时间里，西安警方全力追查、市民自发参与搜救、全网为孩子祈福，而最终的悲剧结果，让无数人为之落泪。
+            </p>
+
+            <!-- 章节1：春日午后的惊魂掳走 -->
+            <h2 class="text-xl font-bold text-news-title mb-4 pt-2">春日午后的惊魂掳走</h2>
+            <p class="text-news-text leading-relaxed mb-4">
+                2 月 20 日下午 3 时许，蒋先生带着 8 岁的蒋光在莲湖区红光小区附近的便民菜市场买草莓。他在摊位前挑选时，叮嘱蒋光在旁等候，仅因与老板短暂议价的几十秒分心，回头便不见孩子踪影。
+            </p>
+            <p class="text-news-text leading-relaxed mb-6">
+                慌乱中，周边商户提醒蒋先生，曾见一名黑衣人将相似孩童拽向马路对面的面包车。蒋先生追至路边时，只见一辆银灰色面包车（车牌号被遮挡）疾驰而去。他立即报警，警方调取监控显示：当日下午 3 时 12 分，蒋光趁父亲不注意跑到马路边，一名穿黑色连帽衫、戴口罩的男子突然从绿化带冲出，20 秒内将孩子抱进路边银灰色面包车，车辆沿红光路向西逃离，最终在 1 公里外的监控盲区消失。
+            </p>
+
+            <!-- 章节分隔线 -->
+            <div class="section-divider"></div>
+
+            <!-- 章节2：7天全城搜救：从追凶到寻踪 -->
+            <h2 class="text-xl font-bold text-news-title mb-4 pt-2">7 天全城搜救：从追凶到寻踪</h2>
+            <p class="text-news-text leading-relaxed mb-4">
+                蒋光被掳走的消息经警方通报和邻里扩散后，迅速引发西安全城关注。2 月 21 日一早，莲湖分局成立 “2・20 儿童被掳案” 专案组，抽调 50 余名警力，一方面根据监控轨迹追查银灰色面包车的去向，排查周边加油站、停车场的线索；另一方面，社区居委会联合志愿者发起 “寻光行动”，200 多名居民第一时间报名，带着印有蒋光照片和黑衣人特征的传单，在红光路沿线及周边社区、村庄分发。
+            </p>
+            <p class="text-news-text leading-relaxed mb-4">
+                随着时间推移，参与搜救的人数不断增加。2 月 22 日起，志愿者队伍从 200 人增至 1500 余人，不仅有西安本地市民，还有咸阳、宝鸡等地的爱心人士自驾赶来。他们分成 12 个小组，白天沿着面包车消失的方向，排查城郊结合部的废弃工厂、国道旁的服务区；夜晚则拿着手电筒，在绕城高速周边的树林、沟渠搜寻，不少人累得坐在路边就睡着了，醒来继续喊着 “蒋光，我们找你来了”。
+            </p>
+            <p class="text-news-text leading-relaxed mb-6">
+                搜救期间，西安本地媒体全程跟踪报道，电视台滚动播放蒋光的照片、黑衣人特征及银灰色面包车信息，电台开通 24 小时寻亲热线。不少市民通过热线提供线索：有人称 2 月 20 日傍晚在长安区见过相似面包车，有人说在鄠邑区看到过穿黑连帽衫的男子带着孩子，警方和志愿者逐一核实，可每次都失望而归。蒋先生夫妇更是 7 天没合过眼，蒋先生每天守在专案组，一遍遍看监控录像，蒋太太则在菜市场旁的路边举着孩子的照片，逢人就问：“你见过我家蒋光吗？穿蓝色外套，会说‘叔叔阿姨好’……” 声音早已哭到沙哑。
+            </p>
+
+            <!-- 章节分隔线 -->
+            <div class="section-divider"></div>
+
+            <!-- 章节3：荒沟里的噩耗，万人心碎 -->
+            <h2 class="text-xl font-bold text-news-title mb-4 pt-2">荒沟里的噩耗，万人心碎</h2>
+            <p class="text-news-text leading-relaxed mb-4">
+                2 月 27 日上午 9 时，长安区王莽街道一位村民在自家耕地附近的荒沟里干活时，发现了一具孩童遗体，衣着与新闻里蒋光穿的蓝色外套高度相似。村民立刻拨打 110，长安分局民警赶到现场后，通过遗体身上携带的奥特曼挂件（蒋光母亲此前提到孩子出门时必带），初步确认是蒋光，并第一时间通知蒋先生夫妇。
+            </p>
+            <p class="text-news-text leading-relaxed mb-4">
+                当蒋先生和蒋太太赶到现场时，看到遗体的瞬间，蒋太太直接扑过去，抱着孩子的身体痛哭：“妈妈的光光，你怎么变成这样了……” 蒋先生则瘫坐在地，双手捶打地面，反复说着：“都怪我，我不该让你离开我的视线……” 现场参与搜救的民警和志愿者也红了眼眶，一位连续搜救 6 天的志愿者抹着眼泪说：“我们一直盼着能找到活着的蒋光，哪怕有一丝希望也好，可现在……”
+            </p>
+            <p class="text-news-text leading-relaxed mb-6">
+                经法医初步勘查，蒋光遗体无明显外伤，但有轻微约束痕迹，结合现场环境及尸检初步判断，孩子系被掳后遭遗弃，因低温、饥饿导致失温死亡（2 月中下旬西安日均气温 - 3℃至 4℃）。目前，遗体已送至殡仪馆进行详细尸检，专案组则围绕荒沟周边展开排查，进一步追查黑衣人的下落。
+            </p>
+
+            <!-- 章节分隔线 -->
+            <div class="section-divider"></div>
+
+            <!-- 章节4：全城悼念：愿罪恶被严惩，愿孩子安息 -->
+            <h2 class="text-xl font-bold text-news-title mb-4 pt-2">全城悼念：愿罪恶被严惩，愿孩子安息</h2>
+            <p class="text-news-text leading-relaxed mb-4">
+                蒋光离世的消息传开后，西安城内被悲伤笼罩。2 月 27 日晚，红光小区门口的广场上，居民自发摆放蜡烛和鲜花，组成 “光光安息” 的图案，数百人手持白菊静静站立，有人低声啜泣，有人轻声念着 “宝贝一路走好”。菜市场里，曾给蒋先生提醒的杂货店老板摆上了蒋光爱吃的草莓，“这孩子每次来都跟我打招呼，这么乖的娃，怎么就遇到这种事……”
+            </p>
+            <p class="text-news-text leading-relaxed mb-4">
+                在西安本地论坛 “华商论坛” 上，“送别蒋光” 的帖子点击量短短 3 小时突破 15 万，上万名网友留言悼念：“愿天堂没有坏人，光光好好睡觉”“一定要抓到黑衣人，给孩子一个交代”。同时，此事也引发公众对儿童安全的强烈关注，不少家长表示会加强对孩子的看护，社区则计划联合警方开展 “防拐骗” 宣传活动，教孩子识别危险、保护自己。
+            </p>
+            <p class="text-news-text leading-relaxed mb-6">
+                截至发稿时（2 月 28 日），蒋先生夫妇仍在处理孩子的后事，社区工作人员和志愿者轮流陪伴在旁。这场持续 7 天的搜救，最终以悲剧收尾，但西安市民在这场行动中展现的善意与坚持，以及对罪恶的愤怒，成为这个春天里无法磨灭的记忆 —— 所有人都在盼着，专案组能早日抓到黑衣人，还蒋光一个公道。
+            </p>
+
+            <!-- 儿童安全提示（呼应新闻社会意义） -->
+            <div class="bg-news-light p-5 rounded-lg mt-8 border-l-4 border-red-500">
+                <h3 class="font-bold text-red-500 mb-2">儿童安全警示</h3>
+                <ul class="text-news-text text-sm space-y-2 list-disc list-inside">
+                    <li>带孩子外出时，切勿让孩子离开视线范围，尤其在人流密集场所（如菜市场、商场）。</li>
+                    <li>提前教孩子记住家庭住址、父母电话，以及“不跟陌生人走、不吃陌生人食物”的安全规则。</li>
+                    <li>若孩子走失，立即报警（儿童走失可直接拨打110，无需等待24小时），同时联系周边人协助寻找。</li>
+                    <li>社区可定期开展防拐骗演练，提升孩子和家长的安全防范意识。</li>
+                </ul>
+            </div>
+        </div>
+
+        <!-- 相关新闻推荐（模拟新闻网页功能） -->
+        <div class="news-container mx-auto mt-8">
+            <h3 class="text-lg font-bold text-news-title mb-4">相关新闻</h3>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+                <a href="#" class="bg-white p-4 rounded-lg shadow-sm hover:shadow transition-shadow">
+                    <p class="text-news-text text-sm hover:text-news-accent">西安多社区开展“儿童防拐骗”宣传，筑牢安全防线</p>
+                </a>
+                <a href="#" class="bg-white p-4 rounded-lg shadow-sm hover:shadow transition-shadow">
+                    <p class="text-news-text text-sm hover:text-news-accent">警方提醒：儿童走失后，这些“黄金救援步骤”要牢记</p>
+                </a>
+            </div>
+        </div>
+    </main>
+
+    <!-- 页脚 -->
+    <footer class="bg-news-title text-white mt-12">
+        <div class="container mx-auto px-4 py-8">
+            <div class="flex flex-col md:flex-row justify-between items-center">
+                <div class="mb-4 md:mb-0">
+                    <p class="text-sm">© 2024 西安晚报 版权所有</p>
+                </div>
+                <div class="flex space-x-6 text-sm">
+                    <a href="#" class="hover:text-gray-300 transition-colors">关于我们</a>
+                    <a href="#" class="hover:text-gray-300 transition-colors">联系方式</a>
+                    <a href="#" class="hover:text-gray-300 transition-colors">版权声明</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- 引入Font Awesome图标（用于元信息图标） -->
+    <link href="https://cdn.jsdelivr.net/npm/font-awesome@4.7.0/css/font-awesome.min.css" rel="stylesheet">
+</body>
+</html>
